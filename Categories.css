@@ -1,0 +1,124 @@
+/* Container */
+.categories-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Controls: dropdown, input, button */
+.categories-controls {
+    display: flex;
+    justify-content: space-between;
+    /* equal spacing */
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.categories-select,
+.categories-input {
+    flex: 1;
+    padding: 10px 15px;
+    margin-right: 10px;
+    /* spacing between items */
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.categories-input {
+    margin-right: 10px;
+}
+
+.categories-select:focus,
+.categories-input:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 10px rgba(37, 117, 252, 0.3);
+    outline: none;
+}
+
+/* Add button */
+.categories-add-button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: #2575fc;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.categories-add-button:hover {
+    background-color: #6a11cb;
+    transform: scale(1.05);
+}
+
+/* Table styling */
+.categories-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.categories-table th,
+.categories-table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    /* proper borders for all cells */
+    text-align: left;
+}
+
+.categories-table th {
+    background-color: #2575fc;
+    color: white;
+    font-weight: 600;
+}
+
+.categories-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Pagination buttons aligned right */
+.categories-pagination {
+    display: flex;
+    justify-content: flex-end;
+    /* right side */
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.pagination-button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #6a11cb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.pagination-button:hover {
+    background-color: #2575fc;
+    transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .categories-controls {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .categories-select,
+    .categories-input,
+    .categories-add-button {
+        margin-right: 0;
+        width: 100%;
+    }
+}
